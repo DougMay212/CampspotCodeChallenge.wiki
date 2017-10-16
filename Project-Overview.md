@@ -19,4 +19,4 @@ You may simply run the gradle task "test" (`./gradlew test` from the commandline
 Instead of using Gradle to run the code, you could also compile and run an executable JAR file.
 1. Compile the JAR file using the gradle task "jar" (`./gradlew jar` from the commandline)
 2. Access the JAR file in the newly created "build/libs/" folder.
-3. Run the file from the commandline by passing the JSON input file's location as the only parameter (Eg. `java -jar build/libs/DougMayCampspotCodeChallenge-1.0.jar src/test/resources/test-case.json`
+3. Execute the program from the commandline by passing the JSON input file's location as the only parameter (Eg. `java -jar build/libs/DougMayCampspotCodeChallenge-1.0.jar src/test/resources/test-case.json`
