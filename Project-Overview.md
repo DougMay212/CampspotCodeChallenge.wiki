@@ -9,10 +9,15 @@ To determine whether or not a campsite was available during the specified time p
 Imagining all the possible alignments of potential reservation period `P` and existing reservation period `E` for a given campsite, I developed a simple algorithm that could also be readily applied to a relational database query in a real application. Given all the possible alignments:
 
    [`Es` --- `Ee`] (`Ps` --- `Pe`)
+
    [`Es` --- (`Ps` --- `Ee`] --- `Pe`)
+
    [`Es` --- (`Ps` --- `Pe`) --- `Ee`]
+
    (`Ps` --- [`Es` --- `Ee`] --- `Pe`)
+
    (`Ps` --- [`Es` --- `Pe`) --- `Ee`]
+
    (`Ps` --- `Pe`) [`Es` --- `Ee`]
 
 I realized that the vectors `Pe`->`Es` and `Ps`->`Ee` would always point in the same direction if `E` and `P` did not overlap. So multiplying (`Pe` - `Es`) and (`Ps` - `Ee`) would always create a negative number if and only if existing reservation `E` and potential reservation `P` overlapped.
